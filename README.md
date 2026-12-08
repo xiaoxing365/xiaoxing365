@@ -1,6 +1,6 @@
 <br />
 
-# 👋 欢迎来到 xiaoxing365 的 GitHub
+# 👋 欢迎来到 xiaoxing365 的主页
 
 ***
 
