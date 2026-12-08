@@ -10,7 +10,7 @@
 - 🎨 **辅学技能**：前端三件套 (HTML/CSS/JS) 、 C/C++
 - ⛏️ **编程启蒙**：Minecraft —— 从红石逻辑到 Mod / 插件开发，自此爱上创造
 - 📺 **B站UP主**：[点击围观](https://space.bilibili.com/2024358517) —— 分享 Java 实战、MC 开发技巧
-- 📝 **博客园**：[xiaoxing365 的博客](https://www.cnblogs.com/xiaoxing365) —— 沉淀技术笔记与踩坑记录
+- 📝 **博客园**：[xiaoxing365 的博客](https://xiaoxing365.com/) —— 沉淀技术笔记与踩坑记录
 
 ***
 
